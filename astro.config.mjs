@@ -7,7 +7,7 @@ import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://hecr.top",
+	site: "https://plzcard.hecr.top",
 	integrations: [mdx(), sitemap()],
 	adapter: cloudflare({
 		platformProxy: {
